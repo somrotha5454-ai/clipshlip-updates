@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "releaseNotes": "ClipShlip v1.0.0 by PHEAKTRA — Initial Windows Release:\n- Local faster-whisper transcription with NVIDIA CUDA 12 GPU acceleration\n- Smart Game / Podcast / IRL vertical reframing + any-corner webcam detection\n- Animated burned-in captions with live timing preview\n- Local Phi-3 Mini AI clip titles & hashtags (exported in a single .mp4)\n- Multi-aspect export (9:16, 4:5, 1:1, 4:3, 16:9, Everywhere, Reels + feed) & ZIP export\n- 11 live themes, in-app Model Downloader, and automatic update alerts",
+  "url": "https://github.com/somrotha5454-ai/clipshlip-updates/releases/download/v1.0.0/ClipShlip-Setup-1.0.0.exe",
+  "sha256": "52324d5d3372b28d27816f9c996a2b304bd74a48d709a3a4438009456440b319",
+  "sizeBytes": 824660982
+}
