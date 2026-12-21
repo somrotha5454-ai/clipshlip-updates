@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "releaseNotes": "ClipShlip v1.0.0 by PHEAKTRA — Initial Windows Release:\n- Local faster-whisper transcription with NVIDIA CUDA 12 GPU acceleration\n- Smart Game / Podcast / IRL vertical reframing + any-corner webcam detection\n- Animated burned-in captions with live timing preview\n- Local Phi-3 Mini AI clip titles & hashtags (exported in a single .mp4)\n- Multi-aspect export (9:16, 4:5, 1:1, 4:3, 16:9, Everywhere, Reels + feed) & ZIP export\n- 11 live themes, in-app Model Downloader, and automatic update alerts",
-  "url": "https://github.com/somrotha5454-ai/clipshlip-updates/releases/download/v1.0.0/ClipShlip-Setup-1.0.0.exe",
-  "sha256": "52324d5d3372b28d27816f9c996a2b304bd74a48d709a3a4438009456440b319",
-  "sizeBytes": 824660982
+  "version": "1.0.1",
+  "releaseNotes": "ClipShlip v1.0.1 by PHEAKTRA — Dec 21 Fixes:\n- Duo preview fixed for YouTube/Game/IRL projects (no more black screen; video + synced captions load immediately)\n- Pre-Generate any-corner webcam auto-detection (including top-right) with automatic mid-video follow as webcam moves\n- Unified default caption position at bottom (8% safe margin) across both Duo preview and burned export\n- Fixed caption style burn-in (Punch Box & all 86 presets: 3-char hex expansion + per-word active highlight + opaque KeywordBox)\n- Fast caption preview early-flush (words appear in seconds while full single-flight transcription continues)\n- Fixed Phi-3 llama-server title & hashtag generation (no longer killed when Generate joins an active preview job; dynamic localhost port + stderr diagnostics)",
+  "url": "https://github.com/somrotha5454-ai/clipshlip-updates/releases/download/v1.0.1/ClipShlip-Setup-1.0.1.exe",
+  "sha256": "72ecf0c32b1bb091f3b5906444d7fec34a8483a6fe83f83bec03d4e9e7d3b5ec",
+  "sizeBytes": 824740021
 }
